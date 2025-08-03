@@ -1,0 +1,87 @@
+PCCOE Admission Assistant
+The PCCOE Admission Assistant is an AI-powered chatbot that answers college admission queries for PCCOE Pune using IBM watsonx.ai. It leverages Retrieval-Augmented Generation (RAG) with vectorized documents such as eligibility criteria, fee structures, application deadlines, and FAQs.
+
+Features
+Answers admission-related questions based on uploaded text and PDF documents
+
+Uses IBM watsonx foundation models through the deployed agent
+
+Node.js backend connects to IBM Cloud using API Key and deployment ID
+
+Simple web frontend using HTML, CSS (Tailwind), and JavaScript
+
+Local development and testing supported
+
+Tech Stack
+Node.js (Express)
+
+HTML, CSS (Tailwind), JavaScript
+
+IBM watsonx.ai + Watson Machine Learning
+
+Vector-based document retrieval
+
+Installation
+Clone this repository:
+
+bash
+Copy
+Edit
+git clone https://github.com/your-username/pccoe-admission-assistant.git
+cd pccoe-admission-assistant
+Install dependencies:
+
+bash
+Copy
+Edit
+npm install
+Create a .env file in the root directory with the following content:
+
+ini
+Copy
+Edit
+IBM_API_KEY=your_ibm_cloud_api_key
+IBM_PROJECT_ID=your_watsonx_project_id
+IBM_DEPLOYMENT_ID=your_agent_deployment_id
+IBM_REGION=us-south
+Start the backend server:
+
+bash
+Copy
+Edit
+node app.js
+Open index.html in your browser to access the assistant.
+
+Usage
+Once running, type questions like:
+
+What is the eligibility for MCA at PCCOE?
+
+What is the last date to apply for B.Tech?
+
+How do I apply for scholarships?
+
+The backend sends the query to IBM watsonx.ai and responds with grounded answers from PCCOE admission documents.
+
+Troubleshooting
+Ensure the API key, deployment ID, and project ID are correctly set in the .env file
+
+Confirm the IBM WML instance is bound to the watsonx project
+
+Do not use very large models (e.g., llama-70b) on the Lite plan
+
+Use only deployed and active agents
+
+Future Scope
+Host backend on Railway, Render, or IBM Cloud Functions
+
+Add multilingual support
+
+Extend to other institutions
+
+Integrate chat on WhatsApp, Telegram, or campus websites
+
+License
+This project is for academic use. IBM watsonx and PCCOE logos or names are used for demonstration only.
+
+
